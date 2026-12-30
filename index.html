@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit converter</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Unit converter</h1>
+  <p class="lead">Type a value and see it in the other unit straight away.</p>
+  <label for="kind">What are you converting?</label>
+  <select id="kind"></select>
+  <div class="row">
+    <div style="flex:1 1 8rem"><label for="a">From</label><input id="a" inputmode="decimal" value="1"><select id="ua" aria-label="From unit"></select></div>
+    <div style="flex:1 1 8rem"><label for="b">To</label><input id="b" inputmode="decimal"><select id="ub" aria-label="To unit"></select></div>
+  </div>
+  <button type="button" id="swap">Swap units</button>
+  <p id="line" class="big" aria-live="polite"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
